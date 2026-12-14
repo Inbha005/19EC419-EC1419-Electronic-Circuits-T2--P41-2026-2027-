@@ -6,8 +6,8 @@
 <img width="643" height="150" alt="image" src="https://github.com/user-attachments/assets/20f3fa20-64ed-4f77-bd24-223155f63f1d" />
 
 
-## tabulation
-
 ## attach graph sheet
+<img width="1436" height="872" alt="image" src="https://github.com/user-attachments/assets/520a988f-50bb-4308-9b9d-b423499cf0f6" />
 
 ## result
+<img width="1388" height="698" alt="image" src="https://github.com/user-attachments/assets/ee42f03d-16ca-43e8-a9cd-51714c236902" />
